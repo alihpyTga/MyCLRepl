@@ -1,4 +1,4 @@
-# pickfiles
+# aestest
 A set of tools to build, release, deploy and test Glamorous Toolkit
 
 ## Local build
