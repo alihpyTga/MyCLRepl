@@ -1,4 +1,4 @@
-# Research_Papers
+# pickfiles
 A set of tools to build, release, deploy and test Glamorous Toolkit
 
 ## Local build
